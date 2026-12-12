@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/taptrums",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/api/songs",
+      "destination": "/catalog.json"
+    }
+  ],
+  "framework": null,
+  "buildCommand": "python3 build.py",
+  "outputDirectory": "dist",
+  "installCommand": ""
+}
